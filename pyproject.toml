@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lerobot_policy_panda_rl"
+version = "1.0.0"
+description = "Reinforcement Learning for pushing a cube with a Franka Panda in MuJoCo using PPO and SAC"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["lerobot==0.7.0", "mujoco>=3.3,<4.2", "torch>=2.7,<2.16", "gymnasium>=1.1.1,<2", "numpy>=2.0,<2.3",
+                "safetensors>=0.4.3,<1.0", "pyyaml>=6.0"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+include = ["panda_rl*", "lerobot_policy_panda_rl*"]

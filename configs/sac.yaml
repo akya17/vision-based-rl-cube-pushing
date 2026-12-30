@@ -1,0 +1,30 @@
+# SAC hyper-parameters. Field meanings: panda_rl/config.py (SACConfig).
+seed: 0
+total_steps: 1500000        # environment steps summed over all environments
+num_envs: 1
+vec_env: sync
+buffer_size: 1000000
+batch_size: 256
+learning_starts: 5000       # uniformly random actions and no updates before this many steps
+updates_per_step: 1.0       # gradient updates per environment step
+gamma: 0.95
+tau: 0.005
+actor_lr: 0.0003
+critic_lr: 0.0003
+alpha_lr: 0.0003
+init_alpha: 0.1
+autotune_alpha: true
+target_entropy: null        # null: -act_dim
+actor_update_interval: 1
+target_update_interval: 1
+normalize_observations: true  # running mean/std of the observations
+hidden_sizes: [256, 256]
+activation: relu
+log_std_min: -5.0
+log_std_max: 2.0
+max_grad_norm: null
+eval_every: 20000
+eval_episodes: 20
+save_every: 100000
+device: cuda                # falls back to cpu on a machine without a GPU
+env: {}                     # EnvConfig overrides for TRAINING only

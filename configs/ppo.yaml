@@ -1,0 +1,28 @@
+# PPO hyper-parameters. Field meanings: panda_rl/config.py (PPOConfig).
+seed: 0
+total_steps: 2000000        # environment steps summed over all environments
+num_envs: 8
+vec_env: subproc            # sync | subproc
+rollout_steps: 256          # batch = num_envs * rollout_steps
+update_epochs: 10
+minibatch_size: 512
+gamma: 0.99
+gae_lambda: 0.95
+clip_coef: 0.2
+clip_value_loss: false
+value_coef: 0.5
+entropy_coef: 0.0
+learning_rate: 0.0003
+anneal_lr: true
+max_grad_norm: 0.5
+target_kl: 0.03
+normalize_advantages: true
+normalize_observations: true
+hidden_sizes: [256, 256]
+activation: tanh
+init_log_std: -1.0          # initial policy std exp(-1) = 0.37: sideways pushing needs precise motions
+eval_every: 100000
+eval_episodes: 20
+save_every: 500000
+device: cuda                # falls back to cpu on a machine without a GPU
+env: {}                     # EnvConfig overrides for TRAINING only

@@ -1,0 +1,51 @@
+{
+  "env_steps": 2000896,
+  "iterations": 977,
+  "best_eval_success_rate": 0.8,
+  "best_eval_return": 313.6966799789695,
+  "final_eval": {
+    "episodes": 20,
+    "success_rate": 0.6,
+    "return_mean": 274.60493828437166,
+    "return_std": 134.22748488177243,
+    "return_min": 50.359639998988605,
+    "return_max": 422.4894860392805,
+    "length_mean": 200.0,
+    "final_distance_mean": 0.06374836792952635,
+    "failure_rate": 0.0,
+    "invalid_actions": 0,
+    "top_contact_steps": 0,
+    "obstacle_contact_rate": 0.15,
+    "motion": {
+      "contact_force_max": 13.142263930676227,
+      "impact_speed": 0.14937915392492598,
+      "harsh_contact_steps": 1.55,
+      "recontacts": 6.9,
+      "contact_steps": 84.45,
+      "cube_speed_max": 0.13454675594823495,
+      "cube_unstable_steps": 2.35,
+      "obstacle_contact_steps": 2.85,
+      "joint_acc_mean": 0.15007874564864349,
+      "joint_acc_max": 0.6941079616925689,
+      "action_rate_mean": 0.2011709626675239,
+      "tcp_speed_max": 0.27211811657447293,
+      "contact_force_max_worst": 112.87470867223261,
+      "joint_acc_max_worst": 3.897516904076873,
+      "cube_speed_max_worst": 0.21150962595770964,
+      "harsh_contact_episode_rate": 0.15
+    },
+    "perception": {
+      "scan_cube_error": 0.0015474112294707083,
+      "scan_yaw_error": 0.672112060826293,
+      "scan_target_error": 0.0008096575526317276,
+      "scan_obstacle_error": 0.002246572117028715,
+      "scan_obstacles_wrong": 0,
+      "track_cube_error_mean": 0.026819646386332045,
+      "track_cube_error_max": 0.050333213025830395,
+      "cube_visible_rate": 0.60875,
+      "track_cube_error_max_worst": 0.19954538910423456
+    },
+    "wall_time_s": 30.212191104888916
+  },
+  "wall_time_s": 7114.0
+}

@@ -1,0 +1,46 @@
+{
+    "type": "panda_sac",
+    "n_obs_steps": 1,
+    "input_features": {
+        "observation.state": {
+            "type": "STATE",
+            "shape": [
+                32
+            ]
+        }
+    },
+    "output_features": {
+        "action": {
+            "type": "ACTION",
+            "shape": [
+                3
+            ]
+        }
+    },
+    "device": "cpu",
+    "dtype": null,
+    "use_amp": false,
+    "use_peft": false,
+    "push_to_hub": false,
+    "repo_id": null,
+    "private": null,
+    "tags": null,
+    "license": null,
+    "pretrained_path": null,
+    "pretrained_revision": null,
+    "normalization_mapping": {
+        "STATE": "MEAN_STD",
+        "ACTION": "IDENTITY"
+    },
+    "hidden_sizes": [
+        256,
+        256
+    ],
+    "activation": "relu",
+    "log_std_min": -5.0,
+    "log_std_max": 2.0,
+    "init_alpha": 0.1,
+    "obs_clip": 10.0,
+    "actor_lr": 0.0003,
+    "critic_lr": 0.0003
+}

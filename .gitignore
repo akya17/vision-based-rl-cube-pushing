@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv*/
+runs/
+frames/
+MUJOCO_LOG.TXT
+.DS_Store
+*.egg-info/

@@ -1,0 +1,10 @@
+# Dependencies (Python >= 3.12, required by LeRobot 0.7; Linux, macOS or Windows).
+--extra-index-url https://download.pytorch.org/whl/cu130
+lerobot==0.7.0
+mujoco==4.1.0
+torch>=2.7,<2.16
+gymnasium==1.4.0
+numpy>=2.0,<2.3
+safetensors>=0.4.3,<1.0
+pyyaml>=6.0
+# optional: matplotlib (scripts/plot_progress.py, scripts/visualize.py --frames)
